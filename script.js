@@ -4,8 +4,8 @@
    ======================================== */
 
 // Configuration
-const API_BASE_URL = 'http://localhost:8000';
-const API_KEY = 'your-secret-api-key';
+const API_BASE_URL = window.location.origin;
+const API_KEY = 'honeypot2026';
 
 // Session management
 let currentSessionId = generateSessionId();
